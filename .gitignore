@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+
+# Secret API key - never share
+.env
+
+# Meeting audio and minutes (may be private)
+uploads/
+outputs/

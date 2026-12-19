@@ -1,0 +1,7 @@
+# Meeting Assistant - exact library versions
+faster-whisper==1.2.1
+av==18.1.1    # version 19 is not compatible with faster-whisper
+google-genai==3.11.1
+streamlit==1.68.0
+python-dotenv==1.2.4
+openai==3.74.1
